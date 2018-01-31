@@ -1,0 +1,16 @@
+# TODO
+
+* architecture
+** polish the existing version,  remove unnecessary clut
+** rework the architecture if necessary
+** document the code
+* commands
+** review all current commands, decide what stays, fix remaining
+** add new commands
+** add command options parser
+** piping
+** add simple command stubs in editor
+* build
+** add tests
+** continuous integration and automate build process
+** issue and register proper extension for firefox and chrome store
