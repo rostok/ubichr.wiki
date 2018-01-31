@@ -10,6 +10,7 @@
     * add command options parser
     * piping
     * add simple command stubs in editor
+    * function to add command aliases
 * build
     * add tests
     * continuous integration and automate build process
