@@ -13,6 +13,7 @@
     * add new commands
     * add command options parser
     * piping
+    * commands history and undo
     * add simple command stubs in editor
     * function to add command aliases
 * build
