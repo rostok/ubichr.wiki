@@ -4,6 +4,10 @@
     * polish the existing version,  remove unnecessary clut
     * rework the architecture if necessary
     * document the code
+* create/review core functions
+    * cliboard management
+    * DOM manipulation
+    * getting and sending data
 * commands
     * review all current commands, decide what stays, fix remaining
     * add new commands
