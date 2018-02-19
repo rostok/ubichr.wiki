@@ -9,14 +9,19 @@
     * DOM manipulation
     * getting and sending data
 * commands
-    * review all current commands, decide what stays, fix remaining
-    * add new commands
     * add command options parser
     * piping
     * commands history and undo
     * add simple command stubs in editor
     * function to add command aliases
+    * add preview and execute command counter for better suggestions
 * build
     * add tests
     * continuous integration and automate build process
     * issue and register proper extension for firefox and chrome store
+
+
+# DONE
+* commands
+    * add new commands
+    * review all current commands, decide what stays, fix remaining
