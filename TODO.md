@@ -18,10 +18,12 @@
 * build
     * add tests
     * continuous integration and automate build process
-    * issue and register proper extension for firefox and chrome store
+    * issue and register proper extension for firefox store
 
 
 # DONE
 * commands
     * add new commands
     * review all current commands, decide what stays, fix remaining
+* build
+    * issue and register proper extension for chrome store
