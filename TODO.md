@@ -12,7 +12,6 @@
     * add command options parser
     * piping
     * commands history and undo
-    * add simple command stubs in editor
     * function to add command aliases
     * add preview and execute command counter for better suggestions
 * build
@@ -24,6 +23,7 @@
 # DONE
 * commands
     * add new commands
+    * add simple command stubs in editor
     * review all current commands, decide what stays, fix remaining
 * build
     * issue and register proper extension for chrome store
