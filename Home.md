@@ -1,3 +1,5 @@
-Welcome to the ubichr wiki!
+Welcome to the UbiChr wiki!
+
+[[Privacy Policy]]
 
 [[TODO]]
